@@ -1,16 +1,16 @@
 name = "Particular ✨ Reforged"
-filename = "particular-26.1.2-Fabric-1.6.1.jar"
+filename = "particular-26.1.2-Fabric-1.6.2.jar"
 side = "client"
 
 [download]
-url = "https://cdn.modrinth.com/data/pYFUU6cq/versions/H8IpCy7E/particular-26.1.2-Fabric-1.6.1.jar"
+url = "https://cdn.modrinth.com/data/pYFUU6cq/versions/gpf86ssT/particular-26.1.2-Fabric-1.6.2.jar"
 hash-format = "sha512"
-hash = "30b132344b590bfa20708a0ae1377968d8215428db42d77f00fe8d0ed517ee10b30118d1c296fc80ae168ed5622efcf95a035c357c67cb951dda2eb00445d0e5"
+hash = "e807bbc85a80e808d23fe0637a6f1dfafac7d6d70336ad4e0508816d6ea26ad0d742b8b29b01b341c74a0ac56243c87eea829a2a1c7705a103bf93b8f80ae372"
 
 [update]
 [update.modrinth]
 mod-id = "pYFUU6cq"
-version = "H8IpCy7E"
+version = "gpf86ssT"
 
 [option]
 optional = true
