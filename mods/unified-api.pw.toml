@@ -1,13 +1,13 @@
 name = "Unified API"
-filename = "unified-api-26.1-1.0-beta-24+fabric.jar"
+filename = "unified-api-26.1-1.0-beta-25+fabric.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/vWUn8M9s/versions/be3hpblG/unified-api-26.1-1.0-beta-24%2Bfabric.jar"
+url = "https://cdn.modrinth.com/data/vWUn8M9s/versions/E6xdQoN5/unified-api-26.1-1.0-beta-25%2Bfabric.jar"
 hash-format = "sha512"
-hash = "3c92c55e89a6eeec9d57d1ef4bda19d9ef8dd9fbe21358a726e9fe83946488a69691443d78335064c560bef6e1ee3ad10f0adc65bb0ddd83e9246f4888daa046"
+hash = "d838afbc3472f4574706e55090ef994a728c47ea07b9ab833219de8d67e4beedc4c1288438f21d916144912ea6bccaa5c68d8b08cc53582181cd74f232030171"
 
 [update]
 [update.modrinth]
 mod-id = "vWUn8M9s"
-version = "be3hpblG"
+version = "E6xdQoN5"

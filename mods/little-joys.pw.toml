@@ -1,13 +1,13 @@
 name = "Little Joys"
-filename = "littlejoys-fabric-26.1.2-26.1.2.5.jar"
+filename = "littlejoys-fabric-26.1.2-26.1.2.6.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/v0j2ftEp/versions/hs2J1UEc/littlejoys-fabric-26.1.2-26.1.2.5.jar"
+url = "https://cdn.modrinth.com/data/v0j2ftEp/versions/R9HlcgYs/littlejoys-fabric-26.1.2-26.1.2.6.jar"
 hash-format = "sha512"
-hash = "fe7c8e0a7267b987315ebd2e5a0d9666d7e4bf7470f87880b2e1c02ffb5e573f0792bdd7eef88a3020bfb94cfd5ba8f35c0c8bf11d204e97a2bec11a1c4ad1de"
+hash = "67e06c1b39e138571fb45fc042516e2864b20cdaffd2282d19679553799b6a6a318a091ba3cb095817164c71ff1c4de7eee217a8e5e41cd39cab45239ed323f2"
 
 [update]
 [update.modrinth]
 mod-id = "v0j2ftEp"
-version = "hs2J1UEc"
+version = "R9HlcgYs"
