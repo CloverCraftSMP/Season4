@@ -1,13 +1,13 @@
 name = "ShatterLib | OctoLib"
-filename = "shatterlib-fabric-0.7.0+26.1.2.jar"
+filename = "shatterlib-fabric-0.7.0.2+26.1.2.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/RH2KUdKJ/versions/IZNCj2sj/shatterlib-fabric-0.7.0%2B26.1.2.jar"
+url = "https://cdn.modrinth.com/data/RH2KUdKJ/versions/fMMnsxvy/shatterlib-fabric-0.7.0.2%2B26.1.2.jar"
 hash-format = "sha512"
-hash = "57e70a337e3870ce2a8ebebe57086249574b15ead0f20706af40df7f28565d758995101cd921c3c61103c9e4b01d8ec0bfc411672a742726a919e3bcecad2fbb"
+hash = "2b9c8d94cb650078be58144b5e2815f2edbfa9a06e1102c09e9d2938c9cff7668458e3a2a53b54b80829d95cebe398ddcaadd1993ed49349358d6376c863d55c"
 
 [update]
 [update.modrinth]
 mod-id = "RH2KUdKJ"
-version = "IZNCj2sj"
+version = "fMMnsxvy"

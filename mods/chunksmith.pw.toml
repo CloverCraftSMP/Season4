@@ -1,13 +1,13 @@
 name = "Chunksmith"
-filename = "chunksmith-4.9.0+26.1.jar"
+filename = "chunksmith-5.1.1+26.1.jar"
 side = "server"
 
 [download]
-url = "https://cdn.modrinth.com/data/4BeAEBIb/versions/QJUg5Chr/chunksmith-4.9.0%2B26.1.jar"
+url = "https://cdn.modrinth.com/data/4BeAEBIb/versions/9y4JCG1t/chunksmith-5.1.1%2B26.1.jar"
 hash-format = "sha512"
-hash = "15a4748fe6d1b660500683b31b013c29c0d74a16bd5c1ed51e0fe1295bda7d9987a0987c21719c51fb93ed010eaa51eede52a87e26c12d86ae55c557cdb3b30e"
+hash = "3d8bc690e08dd1866289b897869c4a8fa89983f49c340801d7e49ddb67424d02f89429b5d8d406ed6926db70fea12ce65610745e15a77d8e2a86f4e21bdf61b7"
 
 [update]
 [update.modrinth]
 mod-id = "4BeAEBIb"
-version = "QJUg5Chr"
+version = "9y4JCG1t"

@@ -1,13 +1,13 @@
 name = "Default Dark Mode"
-filename = "Default-Dark-Mode.zip"
+filename = "Default-Dark-Mode-26.2-2026.12.0.zip"
 side = "client"
 
 [download]
-url = "https://cdn.modrinth.com/data/6SLU7tS5/versions/tPC8gaIQ/Default-Dark-Mode-26.2-2026.6.0.zip"
+url = "https://cdn.modrinth.com/data/6SLU7tS5/versions/eVfUC29S/Default-Dark-Mode-26.2-2026.12.0.zip"
 hash-format = "sha512"
-hash = "ab401a6cb456b1d2d4c6dd907cadab268e9d16363e758857e40b7850d036ac37332cc056c1a9c88f76aebe38314417aec5230825e7704b896c5f114603b913fb"
+hash = "81b20ff5c9c8bfc8ba17da68e493be94c7b6f098011d7c41e57b8123c4db6345dae117ee02cb396203b232eaecc604c13b2783672e9c3d3bcdf42bf8d487ba4c"
 
 [update]
 [update.modrinth]
 mod-id = "6SLU7tS5"
-version = "tPC8gaIQ"
+version = "eVfUC29S"
