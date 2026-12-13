@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 #MISE description="Stages a fresh server in run/server, syncing mods from the local packwiz server"
-#MISE depends=["clean:server", "server:setup-jar"]
+#MISE depends=["server:setup-jar"]
 set -euo pipefail
 
 source "$MISE_LIB/toml.helper.sh"

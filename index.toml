@@ -764,7 +764,7 @@ metafile = true
 
 [[files]]
 file = "mods/fabric-permissions-api.pw.toml"
-hash = "ee90d9985f4475f5b90aeabe2170caac7c26de8fc4f75bfc3652db106a0f1e75"
+hash = "f5831ae41c904aa5544f0c33acf79856a27cf01718c9be93ef7876bcf2bdb1be"
 metafile = true
 
 [[files]]
