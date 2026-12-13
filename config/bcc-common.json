@@ -6,7 +6,7 @@
     ]
   },
   "modpackVersion": {
-    "value": "@modpack_version@",
+    "value": "4.3.0-6-g4556dd4",
     "comments": [
       "The version of the modpack"
     ]
