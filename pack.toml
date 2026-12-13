@@ -6,7 +6,7 @@ pack-format = "packwiz:1.1.0"
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "1ad0b6faae00d8151ebfc587e08184fc320c386f28f1a6ff0e5163815819e032"
+hash = "a1a63022c9f9966ff6b72e1377c49e0ffded4f13ba57105853760d8538006fb5"
 
 [versions]
 fabric = "0.20.1"
@@ -14,4 +14,4 @@ minecraft = "26.1.2"
 unsup = "1.3.0"
 
 [options]
-acceptable-game-versions = ["26.1", "26.1.0", "26.1.1", "26.1.2"]
+acceptable-game-versions = ["26.1", "26.1.0", "26.1.1", "26.1.2", "26.1.x"]

@@ -1,14 +1,14 @@
 name = "Axiom"
-filename = "Axiom-6.1.3-for-MC26.1.jar"
+filename = "Axiom-6.2.1-for-MC26.1.jar"
 side = "client"
 pin = true  # TODO: remove this
 
 [download]
-url = "https://cdn.modrinth.com/data/N6n5dqoA/versions/9Tky53p2/Axiom-6.1.3-for-MC26.1.jar"
+url = "https://cdn.modrinth.com/data/N6n5dqoA/versions/lkMNn1Ek/Axiom-6.2.1-for-MC26.1.jar"
 hash-format = "sha512"
-hash = "45707b2037b27b8853f62fbd9f08b2c76b982623786bb3790276e9395706b44f426b2a5cba381c79fe0e55e09ce5fd4d259d7599d93075e3c6b4a8e9a479e3dc"
+hash = "66cd64005eca14e5ec30a78c0c6ffd36a3780220916c34b1c7ab08eab2d35333b769c5f5c4d122f149d4fb24927e323a7d2524d1662ca0c9a00510f7c83d31f4"
 
 [update]
 [update.modrinth]
 mod-id = "N6n5dqoA"
-version = "9Tky53p2"
+version = "lkMNn1Ek"

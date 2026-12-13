@@ -17,10 +17,6 @@ file = "config/MiniMOTD/main.conf"
 hash = "63b2fbc761cffe5403bbaebe86fb7cda8846aaf624bc37e685ee0e64c5050eff"
 
 [[files]]
-file = "config/antiportals-config.json5"
-hash = "68b4afa08753be86888a17ab4214a4e3f4094a853b7504820d217f4253d8f15e"
-
-[[files]]
 file = "config/bcc-common.json"
 hash = "e54492b89612f5978098f738339b90999955290554fd34491d7b6cca34c5fa22"
 
@@ -457,11 +453,6 @@ hash = "2b8c7c45011fe8b5559560ac9efdf21a0cf5c5b26331b190ba5b4728dc66ef4a"
 metafile = true
 
 [[files]]
-file = "mods/antiportals.pw.toml"
-hash = "6dc8e513f4306bf15f78bd77599473fdaa5744487c548f7141ad44a6d180d741"
-metafile = true
-
-[[files]]
 file = "mods/appleskin.pw.toml"
 hash = "785e74169e884a0535517140796a8448a831abf7f7dfa29cf6326b178c0dcf48"
 metafile = true
@@ -488,12 +479,12 @@ metafile = true
 
 [[files]]
 file = "mods/axiom-client.pw.toml"
-hash = "328449c40c2bda50d2e40752a410ff48b9ed61e63fdf82a12e11e97c1bc9f225"
+hash = "5bfffe5d1b085fb7ee064ded4391dddb5577536f999519acf3f8c0b32702e27d"
 metafile = true
 
 [[files]]
 file = "mods/axiom.pw.toml"
-hash = "a4303e892df178e6244091246c3d142253aee406303225e222b82695b68af6ed"
+hash = "a41d7fcddb9dbc8515de1acd15a32665148490799773d2ec1016d80afd1e7936"
 metafile = true
 
 [[files]]
