@@ -1,13 +1,13 @@
 name = "Freecam"
-filename = "freecam-fabric-1.5.1+mc26.1.2.jar"
+filename = "freecam-fabric-1.6.1+mc26.1.2.jar"
 side = "client"
 
 [download]
-url = "https://cdn.modrinth.com/data/XeEZ3fK2/versions/98LZft3E/freecam-fabric-1.5.1%2Bmc26.1.2.jar"
+url = "https://cdn.modrinth.com/data/XeEZ3fK2/versions/AcXtEl0M/freecam-fabric-1.6.1%2Bmc26.1.2.jar"
 hash-format = "sha512"
-hash = "e49ae3e7e41d31817b5cb998f930db890b78f12dd850c91663775702708038a7d38bacb99f4e2a1c2cd426da748f394b2ad625e56ab25020e9f86d7825a5a5ed"
+hash = "7e5f88a11c14616541f5e549c2c235f69c8e70e43291bbb6b20e9b99a8c215100c002b4254572752ece18cd1ccf7e928a614d8982f70c4c533c85653006f5f07"
 
 [update]
 [update.modrinth]
 mod-id = "XeEZ3fK2"
-version = "98LZft3E"
+version = "AcXtEl0M"

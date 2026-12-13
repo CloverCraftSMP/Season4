@@ -1,16 +1,16 @@
 name = "Sound Physics Remastered"
-filename = "sound-physics-remastered-fabric-1.5.2+26.1.2.jar"
+filename = "sound-physics-remastered-fabric-1.5.5+26.1.2.jar"
 side = "client"
 
 [download]
-url = "https://cdn.modrinth.com/data/qyVF9oeo/versions/Acwz0QbP/sound-physics-remastered-fabric-1.5.2%2B26.1.2.jar"
+url = "https://cdn.modrinth.com/data/qyVF9oeo/versions/jfWQXfxZ/sound-physics-remastered-fabric-1.5.5%2B26.1.2.jar"
 hash-format = "sha512"
-hash = "d8fcbbd5670efdc9212c7a4c1802d5f45fe8cee9ef61e48565460a43576e76933a5fc237f77ff355137487cad76eda41ad13e44b13fe096cd98d648fd38871d0"
+hash = "42b5189b4670ebc12060cc6be8bc04434e1ff64494fa96659bbd78c6b96c06bf8ac76a71d5c7c2100a28d84512cbcda55ede78dbdd2d523b219251e33df47c33"
 
 [update]
 [update.modrinth]
 mod-id = "qyVF9oeo"
-version = "Acwz0QbP"
+version = "jfWQXfxZ"
 
 [option]
 optional = true
