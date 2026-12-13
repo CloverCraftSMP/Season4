@@ -5,6 +5,7 @@
 #   PTERO_SERVER_ID  Server identifier
 #
 #   power <start|stop|restart|kill>       Send a power signal
+#   schedule <name|id> [nowait]
 #   command <console command>            Run a console command (e.g. "save-all flush")
 #   backup <name>                        Create a backup on the panel and wait for it to finish.
 #   prune [keep]                         Delete stale, pipeline-owned backups
@@ -25,6 +26,7 @@ API_BASE="${PTERO_PANEL_URL%/}/api/client/servers/${PTERO_SERVER_ID}"
 BACKUP_PREFIX="pre-release-"
 BACKUP_KEEP="${PTERO_BACKUP_KEEP:-5}"
 BACKUP_TIMEOUT="${PTERO_BACKUP_TIMEOUT:-1800}"
+SCHEDULE_TIMEOUT="${PTERO_SCHEDULE_TIMEOUT:-900}"
 
 log() { printf 'ptero: %s\n' "$*" >&2; }
 die() {
@@ -241,6 +243,40 @@ cmd_power() {
 	log "sent '$signal' to $PTERO_SERVER_ID"
 }
 
+cmd_schedule() {
+    local target="${1:?schedule name or id is required}"
+    local wait="${2:-wait}" id deadline
+
+    if [[ "$target" =~ ^[0-9]+$ ]]; then
+        id="$target"
+    else
+        api_call GET /schedules
+        api_ok || die "listing schedules failed: $(api_error)"
+        id=$(jq -r --arg n "$target" '
+            [.data[]?.attributes | select(.name == $n) | .id] | first // empty
+        ' <<<"$API_BODY")
+        [[ -n "$id" ]] || die "no schedule named '$target'"
+    fi
+
+    api_call POST "/schedules/$id/execute"
+    api_ok || die "running schedule $id failed: $(api_error)"
+    log "triggered schedule '$target' ($id)"
+
+    [[ "$wait" == "nowait" ]] && return 0
+
+    log "waiting for schedule $id to finish (timeout ${SCHEDULE_TIMEOUT}s)"
+    deadline=$((SECONDS + SCHEDULE_TIMEOUT))
+    sleep 5
+    while :; do
+        api_call GET "/schedules/$id"
+        api_ok || die "checking schedule $id failed: $(api_error)"
+        [[ "$(jq -r '.attributes.is_processing' <<<"$API_BODY")" == false ]] && break
+        ((SECONDS < deadline)) || die "timed out waiting for schedule $id"
+        sleep 10
+    done
+    log "schedule $id finished"
+}
+
 main() {
 	case "${1:-}" in
 	power)
@@ -267,6 +303,10 @@ main() {
 		shift
 		cmd_file_put "$@"
 		;;
+	schedule)
+	    shift
+		cmd_schedule "$@"
+	    ;;
 	*) die "unknown command '${1:-}' (see the header of this script for usage)" ;;
 	esac
 }

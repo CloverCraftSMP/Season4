@@ -74,10 +74,10 @@ runs:
 
         "$GITHUB_ACTION_PATH/ptero.sh" file-put /unsup.ini "$ini"
 
-    - name: Restart server
+    - name: Restart server via schedule
       shell: bash
       env:
         PTERO_PANEL_URL: ${{ inputs.panel-url }}
         PTERO_API_KEY: ${{ inputs.api-key }}
         PTERO_SERVER_ID: ${{ inputs.server-id }}
-      run: '"$GITHUB_ACTION_PATH/ptero.sh" power restart'
+      run: '"$GITHUB_ACTION_PATH/ptero.sh" schedule "release restart"'
