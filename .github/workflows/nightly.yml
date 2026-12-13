@@ -1,0 +1,51 @@
+name: Nightly
+
+on:
+  schedule:
+    - cron: '0 0 * * *' # 00:00 UTC daily
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: nightly
+  cancel-in-progress: true
+
+jobs:
+  validate:
+    uses: ./.github/workflows/validate.yml
+
+  build:
+    needs: validate
+    uses: ./.github/workflows/build.yml
+    with:
+      channel: staging
+
+  publish:
+    name: Publish Nightly Artifact
+    needs: build
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Download clients
+        uses: actions/download-artifact@v8
+        with:
+          name: ${{ needs.build.outputs.artifact }}
+          path: build/
+
+      - name: Upload Prism instance
+        uses: actions/upload-artifact@v7
+        with:
+          path: build/prism-unsup-staging.zip
+          archive: false
+          if-no-files-found: error
+          retention-days: 7
+
+      - name: Upload unsup mrpack
+        uses: actions/upload-artifact@v7
+        with:
+          path: build/unsup-staging.mrpack
+          archive: false
+          if-no-files-found: error
+          retention-days: 7
