@@ -1,0 +1,8 @@
+{
+  "bbe.config.storage.main": [
+    {
+      "option": "optimize.sign",
+      "value": false
+    }
+  ]
+}

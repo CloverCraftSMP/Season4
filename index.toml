@@ -5,6 +5,10 @@ file = ".pteroignore"
 hash = "c84fbfb72951d63261db3ec3a4398da921dddfa08ef8df13433b7f1e07d7525d"
 
 [[files]]
+file = "config/BBEConfig.json"
+hash = "5817ba4ceb1df60c0b9ca94b53d11e997899375c789dc96996b2976fa0b497bb"
+
+[[files]]
 file = "config/EssentialCommands.properties"
 hash = "5657d073d75c9aea2a0bd8ee5cc5e299039d990aa1242eebc52f7b2ede2fe0af"
 
@@ -1474,7 +1478,7 @@ metafile = true
 
 [[files]]
 file = "mods/unified-api.pw.toml"
-hash = "785fcf0a2940f940ab2d7ccec96a92e7cc6acbe2a2b0e34ff6fc2b0f89f7bce4"
+hash = "2972820bd4255531e6d85f634f829f88da0adfd90df58507e31e0b7e97dd9eea"
 metafile = true
 
 [[files]]
