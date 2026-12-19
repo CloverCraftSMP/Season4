@@ -347,7 +347,7 @@ hash = "ed8d0ab434fddead09884c3f37b9bdbe4e02f12a998f79f0f50d86921fc45f40"
 
 [[files]]
 file = "config/openpartiesandclaims-server.toml"
-hash = "d2a86a2381444b44a36ae423f1d0b2efaf45a6a63a3010c532d1e3c6e101227f"
+hash = "94ff337fe026e5655a95570523aa1cd911c1bde42d705ed2a15d660bdfee5b48"
 
 [[files]]
 file = "config/preferred-gamerules.properties"
