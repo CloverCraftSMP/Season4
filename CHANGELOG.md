@@ -5,6 +5,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 ## [Unreleased]
 
+## [4.4.0] - 2026-12-19
+
 ### Added
 - Stonecutter unpacking recipe for netherwart block
 - Dye conversion recipes between netherwart and warped wart blocks
