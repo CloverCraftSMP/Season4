@@ -12,3 +12,6 @@ playerConfigurablePlayerConfigOptions = [
   "parties.receiveLocationsFromParty",
   "parties.receiveLocationsFromMutualAllyParties",
 ]
+
+  [serverConfig.claims]
+    maxPlayerClaimForceloads = 64

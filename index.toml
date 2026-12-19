@@ -347,7 +347,7 @@ hash = "ed8d0ab434fddead09884c3f37b9bdbe4e02f12a998f79f0f50d86921fc45f40"
 
 [[files]]
 file = "config/openpartiesandclaims-server.toml"
-hash = "f1f55eb47fc96872addf2be3f4227b4e09acca6e756acea8c29245b0920f2d93"
+hash = "d2a86a2381444b44a36ae423f1d0b2efaf45a6a63a3010c532d1e3c6e101227f"
 
 [[files]]
 file = "config/preferred-gamerules.properties"
@@ -599,7 +599,7 @@ metafile = true
 
 [[files]]
 file = "mods/clover-core.pw.toml"
-hash = "67557692b31d6e3b8a1f9f2c34b9a629f7e5d77470556614b31e0be8e8a67db7"
+hash = "a9383e3b9caff801b4ca7d8047847f56e271a8858f704c0df5ad8eb89771eafb"
 metafile = true
 
 [[files]]

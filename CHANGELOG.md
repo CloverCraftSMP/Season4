@@ -5,6 +5,20 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 ## [Unreleased]
 
+### Added
+- Stonecutter unpacking recipe for netherwart block
+- Dye conversion recipes between netherwart and warped wart blocks
+- Custom death drops for Alexa, Addy, Peii, and Me (Colonel)
+- Stonecutter recipe for hay block -> straw bed
+- Winter 2026 advancements pack until February
+- Reusable straw beds (like comforts sleeping bags)
+
+### Changed
+- Chunk forceload limit in claims is now 64 (previously 10)
+- Smooth sandstone can be instamined with efficiency 5
+- Moved the luckperms data folder out of mods and into config
+  - "so much better" -Syfe
+
 ## [4.3.0] - 2026-11-25
 
 ### Added
