@@ -424,12 +424,12 @@ metafile = true
 
 [[files]]
 file = "mods/advanced-core-info.pw.toml"
-hash = "8c13ec269e66c66618ee95fea53088880d9098cb5aac56cb2c3c8d8b7da17c04"
+hash = "c8acb7844cbbd8b0fff42e24025062589392c5f43999ff01ea59c3a471dfd1b9"
 metafile = true
 
 [[files]]
 file = "mods/advanced-loot-info.pw.toml"
-hash = "ca2b968752576a581aff29a08e7adbef513c9f53adb09f84e9ec916ca3dfb869"
+hash = "d4aaffbf652290a98d56132178fad36058b12947e2601d87603bb2d6d0defb2f"
 metafile = true
 
 [[files]]
@@ -439,7 +439,7 @@ metafile = true
 
 [[files]]
 file = "mods/advancements-reloaded.pw.toml"
-hash = "d3ebef32fadf877a676d864a27cbe0939f133c0ae998ab26e0232dc580aa2820"
+hash = "a585c002df1cc0892187318255b027144a2eb80d5110a3fdef0c82e5b4154910"
 metafile = true
 
 [[files]]
@@ -494,7 +494,7 @@ metafile = true
 
 [[files]]
 file = "mods/baguettelib.pw.toml"
-hash = "3469cf7eea3ff8d9ca130b2db65ea7f165868a08f6f5132a60bcddfb17362c05"
+hash = "6b3f4b63bbf1b689e5f4e1f158eab7184f523ed8a3493ea1dd1b4a973580f403"
 metafile = true
 
 [[files]]
@@ -604,7 +604,7 @@ metafile = true
 
 [[files]]
 file = "mods/collective.pw.toml"
-hash = "f99faa728cb274689202e2fdd458122d69ce79dd750f905651f906d6c883be09"
+hash = "ec3b74a5ff142c01f09f0f556a9efe37d269f552a75449fa2cfe2c2fb12afbde"
 metafile = true
 
 [[files]]
@@ -664,7 +664,7 @@ metafile = true
 
 [[files]]
 file = "mods/cubes-without-borders.pw.toml"
-hash = "eda1d045482f2f78dc45b0471bf4960411328e78e97c8e8604679a68c93e1d79"
+hash = "52a1e9918524251ed38f05fbe919e1d5615f4132bd7cb598410bb5018503cad0"
 metafile = true
 
 [[files]]
@@ -704,7 +704,7 @@ metafile = true
 
 [[files]]
 file = "mods/elytra-trims.pw.toml"
-hash = "6cd3fe2d243503729519f80665bbf4eb30b67448e8398252beea4a01b3de4e26"
+hash = "d4dda450035a1e2584383b8d03c22c236ec8ba901fd7373d764be78cb830c141"
 metafile = true
 
 [[files]]
@@ -734,7 +734,7 @@ metafile = true
 
 [[files]]
 file = "mods/entitytexturefeatures.pw.toml"
-hash = "ea4a1a3cfd006ea73eed2c0cb1d6a161e94335dbceabff8d86dbe0d80fa51cf7"
+hash = "7d10982401d04cc866c1854e91795b8cffffc9faf2d8bfe1ab66d1cb67fdb814"
 metafile = true
 
 [[files]]
@@ -844,7 +844,7 @@ metafile = true
 
 [[files]]
 file = "mods/gnetum.pw.toml"
-hash = "f7c6c7dfc56eead7aa4268612dd07d3a8ab4fb755afc93f3ae2246f79b3355af"
+hash = "e04d9c24d833bc55281121793b47635e25a7ba5ef2045077a78e18d8d7048d66"
 metafile = true
 
 [[files]]
@@ -874,12 +874,12 @@ metafile = true
 
 [[files]]
 file = "mods/immediatelyfast.pw.toml"
-hash = "59d8a7808f69deae5bc1c17ed2db6c28cb231398681f6f7902ae7e92da229e1a"
+hash = "b06c0c7bbbb448632da443f5e3ff58d858e9056ae609e3796f887991d86a7f56"
 metafile = true
 
 [[files]]
 file = "mods/inventory-particles.pw.toml"
-hash = "2c7f79a046b1713579ccdb1ad9c088085590f23fcdb3c94a209c3717bb5a9f26"
+hash = "fcd2a72ed3f71a90f75a4dc74704100794ca5ca60d787074e1ce8313042a58e7"
 metafile = true
 
 [[files]]
@@ -919,7 +919,7 @@ metafile = true
 
 [[files]]
 file = "mods/ixeris.pw.toml"
-hash = "130ace54bec945935d8a778f980821a07930a7d70103afdce6a75385abf37636"
+hash = "c0d57f51850ccbe845c0c2d682ae20a5a4ae8766a5d2c4ffa5faacf962ffe856"
 metafile = true
 
 [[files]]
@@ -944,7 +944,7 @@ metafile = true
 
 [[files]]
 file = "mods/joy-of-painting.pw.toml"
-hash = "5a0e2d78899f9344e599750c7631b734aaeab366ad0d83fad2fed98c4cbf8fbc"
+hash = "071f3f9bea5801d55010ea7bbc27851fe263ae9f372d2e39f39cade19a234e64"
 metafile = true
 
 [[files]]
@@ -1054,12 +1054,12 @@ metafile = true
 
 [[files]]
 file = "mods/mezzconfig-client.pw.toml"
-hash = "55d50a46a73d452ad19dfac4d2245c4cfd1639fb5325c234e0aaeba8f47df6d9"
+hash = "6618fcdb4e03a1367d8c873768a057509aec4c5100ae540a5e66ba76e8875f50"
 metafile = true
 
 [[files]]
 file = "mods/mezzconfig.pw.toml"
-hash = "2dd58ddd040302e19512efb26ba7faf9e1a516f2705326b7b56e62b17f26bcaa"
+hash = "474d4e9dd94eef481c8d3594fc3a49ce0be8974408c1b341763d9e201c559e7f"
 metafile = true
 
 [[files]]
@@ -1104,7 +1104,7 @@ metafile = true
 
 [[files]]
 file = "mods/mossylib.pw.toml"
-hash = "3b5924c28589aa39e90fd576d6d5f5479ca99ee88c36e062240b967f91fe30b2"
+hash = "79aa0d2ac6b686a87d68709b8cd9a0736b4b4af125c18ee01e022ae67895f9b2"
 metafile = true
 
 [[files]]
@@ -1194,7 +1194,7 @@ metafile = true
 
 [[files]]
 file = "mods/particle-effects.pw.toml"
-hash = "ea8d41c8a277fd8c2786cbb3d80f76911173803b9e9dc6b081f3a411c3daa5a3"
+hash = "e329d6e9acdba435080b9839767916b8e4b6cd7156b614bae17c17fb03c3bdda"
 metafile = true
 
 [[files]]
@@ -1204,7 +1204,7 @@ metafile = true
 
 [[files]]
 file = "mods/particular-reforged.pw.toml"
-hash = "8a7be72c497746f634682eb4894498d2149227cb93086ce41afd36f4b6976187"
+hash = "0533f69f1ac7a02342cf35c563808c26a12a580c6e3dfc70802b9e0006edf4aa"
 metafile = true
 
 [[files]]
