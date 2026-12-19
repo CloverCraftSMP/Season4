@@ -346,6 +346,26 @@ file = "config/luckperms/luckperms.conf"
 hash = "ed8d0ab434fddead09884c3f37b9bdbe4e02f12a998f79f0f50d86921fc45f40"
 
 [[files]]
+file = "config/luckperms/toml-storage/groups/communityrep.toml"
+hash = "a03bb36a1cfd74cdf62bcce743beb6bf1b213614cd7ab420e7a97ffb3e139084"
+
+[[files]]
+file = "config/luckperms/toml-storage/groups/default.toml"
+hash = "bfebf7cb25aa98b5f7e686518566c54b0f0d1ac731b8bed3807260b22136b7ff"
+
+[[files]]
+file = "config/luckperms/toml-storage/groups/dev.toml"
+hash = "bb6a01a9975b4a529534ca5f280bd61fb1fd81cd3cfb03bbd5d8b4af7a6e30ca"
+
+[[files]]
+file = "config/luckperms/toml-storage/groups/offduty.toml"
+hash = "1c274fc7339b076a2af97b00ae0fe13cd8dc4d1e362a9e4421a8d56f76ecf3f4"
+
+[[files]]
+file = "config/luckperms/toml-storage/groups/staff.toml"
+hash = "ce01fbf4a81c6d096b39861d6aa27600f453c3ba6a078e5f2c9b75236ca6ca96"
+
+[[files]]
 file = "config/openpartiesandclaims-server.toml"
 hash = "94ff337fe026e5655a95570523aa1cd911c1bde42d705ed2a15d660bdfee5b48"
 
@@ -738,11 +758,6 @@ hash = "ea4a1a3cfd006ea73eed2c0cb1d6a161e94335dbceabff8d86dbe0d80fa51cf7"
 metafile = true
 
 [[files]]
-file = "mods/essential-commands.pw.toml"
-hash = "5f3716f1cd416f0ba0660abcb7907fc965d5f1cad74d023cc07ed324d39105d0"
-metafile = true
-
-[[files]]
 file = "mods/eunomia.pw.toml"
 hash = "7ccd024918157efe4ba381882f0064191691d5e1b4fca5ecb95bf704f67458f0"
 metafile = true
@@ -1011,26 +1026,6 @@ metafile = true
 file = "mods/luckperms.pw.toml"
 hash = "abaff630ec5a2f28ada62238b81a05313d5609282fa182ca64ba1bab7953d9ee"
 metafile = true
-
-[[files]]
-file = "mods/luckperms/toml-storage/groups/communityrep.toml"
-hash = "a03bb36a1cfd74cdf62bcce743beb6bf1b213614cd7ab420e7a97ffb3e139084"
-
-[[files]]
-file = "mods/luckperms/toml-storage/groups/default.toml"
-hash = "bfebf7cb25aa98b5f7e686518566c54b0f0d1ac731b8bed3807260b22136b7ff"
-
-[[files]]
-file = "mods/luckperms/toml-storage/groups/dev.toml"
-hash = "bb6a01a9975b4a529534ca5f280bd61fb1fd81cd3cfb03bbd5d8b4af7a6e30ca"
-
-[[files]]
-file = "mods/luckperms/toml-storage/groups/offduty.toml"
-hash = "1c274fc7339b076a2af97b00ae0fe13cd8dc4d1e362a9e4421a8d56f76ecf3f4"
-
-[[files]]
-file = "mods/luckperms/toml-storage/groups/staff.toml"
-hash = "ce01fbf4a81c6d096b39861d6aa27600f453c3ba6a078e5f2c9b75236ca6ca96"
 
 [[files]]
 file = "mods/malilib.pw.toml"
@@ -1475,11 +1470,6 @@ metafile = true
 [[files]]
 file = "mods/untitled-duck-mod.pw.toml"
 hash = "8f2864bb790b146e992841652bf382d3388f86bb432486796793d5a47195973c"
-metafile = true
-
-[[files]]
-file = "mods/vanilla-permissions.pw.toml"
-hash = "6418dc966f96f9ef8b8dbc48950ae61da2f538b35941b92b404e245f402ddb02"
 metafile = true
 
 [[files]]
