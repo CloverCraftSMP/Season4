@@ -5,6 +5,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 ## [Unreleased]
 
+## [4.4.1] - 2026-12-20
+
 ### Fixed
 - Most winter advancement progress now persists between sessions (relogs & deaths)
 
