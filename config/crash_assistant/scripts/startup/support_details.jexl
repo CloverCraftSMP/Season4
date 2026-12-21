@@ -1,0 +1,36 @@
+var SLOT = "clovercraft";
+var structure = GeneratedMessage.getCurrentStructure();
+var placeholder = "$CUSTOM/" + SLOT + "$";
+if (!structure.contains(placeholder)) {
+    GeneratedMessage.overrideStructure(structure.contains("$ANALYSIS_RESULT$")
+        ? structure.replace("$ANALYSIS_RESULT$", "$ANALYSIS_RESULT$\n" + placeholder + "\n")
+        : structure + "\n" + placeholder);
+}
+
+var mods = ModListUtils.getCurrentModList(true).stream().toMap(m -> m.modId, m -> m);
+var has = id -> mods.get(id) != null;
+
+// flavours inferred from marker mods, update these if they're moved
+var profile = has("smoothscroll") ? "ultra" : (has("iris") ? "standard" : "lite");
+var lod = has("voxy") ? "voxy" : (has("distanthorizons") ? "dh" : "none");
+var map = has("xaerominimap") ? "xaeros-minimap" : (has("xaeroworldmap") ? "xaeros" : (has("hoofprint") ? "hoofprint" : "none"));
+var viewers = new('java.util.ArrayList');
+for (var v : ["emi", "roughlyenoughitems", "jei"]) {
+    if (has(v)) { viewers.add(v); }
+}
+var extras = new('java.util.ArrayList');
+for (var e : ["litematica", "minihud", "axiom", "flashback"]) {
+    if (has(e)) { extras.add(e); }
+}
+
+var lower = ArgUtils.getSafeJvmArgs() == null ? "" : ArgUtils.getSafeJvmArgs().toLowerCase();
+var unsup = (lower.contains("-javaagent:") && lower.contains("unsup"))
+    || ClassExistenceChecker.classExists("diy.y2k.unsup.agent.Bootstrap");
+
+GeneratedMessage.putCustom(SLOT, "flavours", "Flavours (inferred): profile=" + profile + ", lod=" + lod
+    + ", map=" + map + ", recipe viewer=" + (viewers.isEmpty() ? "none" : viewers.toString())
+    + (extras.isEmpty() ? "" : ", extras=" + extras.toString()), 100);
+GeneratedMessage.putCustom(SLOT, "unsup", "unsup: " + (unsup ? "running" : "NOT RUNNING (no auto-updates)"), 90);
+GeneratedMessage.putCustom(SLOT, "java", "Java " + PlatformHelp.javaVersion + " on " + PlatformHelp.OS
+    + ", Xmx " + MemoryUtils.formatMemorySize(MemoryUtils.getJvmMaxHeapBytes())
+    + ", RAM " + MemoryUtils.formatMemorySize(MemoryUtils.getSystemTotalMemoryBytes()), 80);

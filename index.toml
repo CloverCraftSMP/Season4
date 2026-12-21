@@ -30,7 +30,27 @@ hash = "b0751863faf735896965a2f3bd214e3e067784445de9af5a8e524f5b5a3089ae"
 
 [[files]]
 file = "config/crash_assistant/config.toml"
-hash = "58aa55a8a7d0b9bf3fc6941de10cd6b53037d0c2f77ec27d479f51ac088ab3c7"
+hash = "2ba83e99c4def67b8f3b1fbdbab768fa032912e7695c20163b8f89ccc5cad6e4"
+
+[[files]]
+file = "config/crash_assistant/scripts/startup/essential_mod_blacklist.jexl"
+hash = "cbfeba101873f1ece29ea7af22d30135261f5b99b8a36ea56cc0b9880855f4df"
+
+[[files]]
+file = "config/crash_assistant/scripts/startup/jvm_gc.jexl"
+hash = "c966134a5e5c4d4c246889168e74b313b031272adc6d8353c440254e89990caf"
+
+[[files]]
+file = "config/crash_assistant/scripts/startup/memory.jexl"
+hash = "6b57dcea1ae619c664bd4c5ed561eb1b8e1fabafc335f2317d36e623793291cb"
+
+[[files]]
+file = "config/crash_assistant/scripts/startup/support_details.jexl"
+hash = "fec5dba5f68be1dbc869bd4416e1fbbb87af9acde61c0dd6eeb1d3acf9ada712"
+
+[[files]]
+file = "config/crash_assistant/scripts/startup/unsup_check.jexl"
+hash = "ed7f3739894f924446df69a8662331d95fa00fb7303c743ebb9a21fbbaf4076e"
 
 [[files]]
 file = "config/enhancedgroups/enhancedgroups.properties"

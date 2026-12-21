@@ -1,0 +1,43 @@
+var BLOCK_LAUNCH = true;
+var MIN_UNSUP = "1.3.0";
+var KEY = "unsup_missing_ack";
+
+var jvmArgs = ArgUtils.getSafeJvmArgs();
+var lower = jvmArgs == null ? "" : jvmArgs.toLowerCase();
+
+// Prism: -javaagent:.../com/unascribed/unsup/1.3.0/unsup-1.3.0.jar
+// Manual: -javaagent:unsup.jar
+var agentArg = lower.contains("-javaagent:") && lower.contains("unsup");
+var agentClass = ClassExistenceChecker.classExists("diy.y2k.unsup.agent.Bootstrap");
+var hasUnsup = agentArg || agentClass;
+
+var version = null;
+var m = Pattern.compile("unsup-(\\d+(?:\\.\\d+)+)\\.jar").matcher(lower);
+if (m.find()) {
+    version = m.group(1);
+}
+
+if (!hasUnsup) {
+    Startup.putCopiedResult("unsup_missing",
+        "!! unsup agent NOT detected: this install does not auto-update (manual/standalone install or agent removed)", 900);
+
+    if (!ModListDiff.isModpackCreator()) {
+        var dismissed = CrashAssistantLocalConfig.get(KEY) == true;
+        var msg = "<strong>unsup is not running</strong>, CloverCraft <strong>will not update itself</strong>.\n\n"
+            + "Once the server updates, your mods will no longer match and you may be unable to join or hit crashes.\n\n"
+            + "Install the pack with the <strong>Prism</strong> instance or the <strong>unsup .mrpack</strong> "
+            + "(which needs <strong>-javaagent:unsup.jar</strong> in your JVM arguments).";
+
+        var warn = BLOCK_LAUNCH ? Startup.addCrashWarning(msg) : Startup.addBootWarning(msg);
+        warn.withPriority(11000)
+            .withDontShowAgain(KEY)
+            .withCustomDontShowAgainCheckboxText("I know what I'm doing and will fix any issues myself");
+
+        if (BLOCK_LAUNCH && !dismissed) {
+            Startup.markForCrash();
+        }
+    }
+} else if (version != null && VersionUtils.isLower(version, MIN_UNSUP)) {
+    Startup.putCopiedResult("unsup_outdated",
+        "unsup " + version + " is older than the pinned " + MIN_UNSUP, 500);
+}
