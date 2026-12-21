@@ -1,0 +1,31 @@
+var allMods = ModListUtils.getCurrentModList(true);
+var mods = allMods.stream().toMap(m -> m.modId, m -> m);
+
+var essential = mods.get("essential");
+var essentialContainer = mods.get("essential-container");
+
+var target = essential != null ? essential : essentialContainer;
+
+if (target != null) {
+    var bypassKey = "essential_bypass_key";
+    var isBypassed = CrashAssistantLocalConfig.get(bypassKey) == true;
+
+    var warn = Startup.addCrashWarning(
+        target.jarName + " (Essential) will prevent you from updating your game and cause other issues! "
+        + "Please remove it before reporting any problems."
+    );
+
+    warn.withModActions(target)
+        .withDontShowAgain(bypassKey)
+        .withCustomDontShowAgainCheckboxText(
+            "I accept the risks for any issues/crashes I encounter with the modpack and the modpack update process"
+        )
+        .withOkDelay(15);
+
+    if (!isBypassed) {
+        Startup.markForCrash();
+    }
+
+    Startup.putCopiedResult("essential_bypassed",
+        "!! User has Essential installed and dismissed the warning: " + target.jarName, 1000);
+}
