@@ -1,12 +1,12 @@
 name = "CloverCraft Season 4"
 author = "CloverCraft Team, Syfe, Colonel"
-version = "@modpack_version@"
+version = "4.4.2"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "b31db6309897943ef602da226d4206be7b1a020d1910c61420aa24918ca7e219"
+hash = "4cb6c5d538407562895599b64b4c7a35192c7e487fff941e9ae072ed08ed045e"
 
 [versions]
 fabric = "0.20.1"
