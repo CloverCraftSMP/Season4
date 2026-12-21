@@ -1,6 +1,7 @@
 ## What's new
 
-@changelog@
+### Changed
+- Replaced parrot with chicken in "The Twelve Days of Christmas" advancement, as parrots refused to breed in captivity.
 
 ---
 

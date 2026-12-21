@@ -18,7 +18,7 @@ hash = "63b2fbc761cffe5403bbaebe86fb7cda8846aaf624bc37e685ee0e64c5050eff"
 
 [[files]]
 file = "config/bcc-common.json"
-hash = "e54492b89612f5978098f738339b90999955290554fd34491d7b6cca34c5fa22"
+hash = "4c9ddf18a85928589fe86972b24ceba3f10a99125a7c75d839ce80e7513a3e4e"
 
 [[files]]
 file = "config/betterarcheology.jsonc"
@@ -31,6 +31,10 @@ hash = "b0751863faf735896965a2f3bd214e3e067784445de9af5a8e524f5b5a3089ae"
 [[files]]
 file = "config/crash_assistant/config.toml"
 hash = "2ba83e99c4def67b8f3b1fbdbab768fa032912e7695c20163b8f89ccc5cad6e4"
+
+[[files]]
+file = "config/crash_assistant/modlist.json"
+hash = "c6a21bda604b927b4f6138d0c1b16ceed744de2231517f38c932b043fd4c7911"
 
 [[files]]
 file = "config/crash_assistant/scripts/startup/essential_mod_blacklist.jexl"
@@ -62,7 +66,7 @@ hash = "c74280302f65500d2df5f9ae424d5f763532db7a003b3709d4e04e3effc0eff3"
 
 [[files]]
 file = "config/fancymenu/assets/changelog.md"
-hash = "7de86303552f7e82fcddb48f544fda261840cebab209b61e769393d6ec7e0c20"
+hash = "62a7ddf2193ae24ed9cb56a25af0a74d8bb6de49a421f7b48f71f5b6750345e2"
 
 [[files]]
 file = "config/fancymenu/assets/clovercraft_logo.png.pw.toml"
@@ -111,7 +115,7 @@ hash = "cf7eb30e92f32797bb20e2c08cf116f4811ee71b42e57012ecb85587d2f707f6"
 
 [[files]]
 file = "config/fancymenu/customization/title_screen_layout.txt"
-hash = "7495c9baa1c2dd2fb2435ed0c53076b0570bbc270702a6722c93323dca1e135d"
+hash = "e04c2f870b44247e61cfb5be1df843b043cc03c374e9e10ba4aad70af124b10d"
 
 [[files]]
 file = "config/fancymenu/layout_editor/widgets/element_layer_control.lewidget"
@@ -1631,7 +1635,7 @@ hash = "2a34409176894b25eea41aba34d75672ed9e915a27fe14d11b94b4ef5d087096"
 
 [[files]]
 file = "unsup.ini"
-hash = "cdc0203f709154a8f5e12530ebb44b05b9db03d4cec243b69250b51037ebf59b"
+hash = "0f105d0f2c81da857cf04c912b44b71dcad25261ef1de9f70657602c53b45a6c"
 
 [[files]]
 file = "unsup.toml"
