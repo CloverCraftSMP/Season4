@@ -1,0 +1,72 @@
+var CRITICAL_GB = 1.0;
+var MIN_GB = 3.0;
+var LOD_MIN_GB = 6.0;
+var MAX_GB = 12.0;
+var LOD_MAX_GB = 16.0;
+var OS_SHARE = 0.8;
+
+var xmxBytes = MemoryUtils.getJvmMaxHeapBytes();
+var xmxGB = MemoryUtils.bytesToGigabytes(xmxBytes);
+var xmx = MemoryUtils.formatMemorySize(xmxBytes);
+var ramBytes = MemoryUtils.getSystemTotalMemoryBytes();
+var swapBytes = MemoryUtils.getSystemTotalSwapBytes();
+
+var mods = ModListUtils.getCurrentModList(true).stream().toMap(m -> m.modId, m -> m);
+var lod = mods.get("voxy") != null ? "Voxy" : (mods.get("distanthorizons") != null ? "Distant Horizons" : null);
+var minGB = lod != null ? LOD_MIN_GB : MIN_GB;
+var maxGB = lod != null ? LOD_MAX_GB : MAX_GB;
+
+Startup.putCopiedResult("memory_info", "Xmx " + xmx + ", system RAM " + MemoryUtils.formatMemorySize(ramBytes)
+    + " + swap " + MemoryUtils.formatMemorySize(swapBytes), 1);
+
+// more than the machine physically has, JVM will crash or OS will kill it.
+if (xmxBytes > ramBytes + swapBytes) {
+    Startup.addBootWarning(LanguageProvider.get("custom.over_allocation")
+            .replace("$XMX$", xmx)
+            .replace("$TOTAL_CAPACITY$", MemoryUtils.formatMemorySize(ramBytes + swapBytes)))
+        .withPriority(12000)
+        .withMemoryAllocationGuide();
+} else if (ramBytes > 0 && xmxBytes > ramBytes * OS_SHARE) {
+    Startup.addBootWarning("You allocated <strong>" + xmx + "</strong> out of <strong>"
+            + MemoryUtils.formatMemorySize(ramBytes) + "</strong> of RAM.\n\n"
+            + "That leaves too little for your system and Java's own overhead, which causes heavy stutters or crashes. "
+            + "Try <strong>" + MemoryUtils.formatMemorySize(Math.round(ramBytes * 0.6)) + "</strong> or less.")
+        .withDontShowAgain("ram_os_share_check")
+        .withMemoryAllocationGuide();
+}
+
+if (xmxGB < CRITICAL_GB) {
+    Startup.addBootWarning(LanguageProvider.get("custom.critical_min")
+            .replace("$XMX$", xmx)
+            .replace("$MIN_RECOMMENDED$", minGB.toString()))
+        .withPriority(12000)
+        .withOkDelay(5)
+        .withMemoryAllocationGuide();
+} else if (xmxGB < minGB) {
+    var msg = LanguageProvider.get("custom.min_recommended")
+        .replace("$XMX$", xmx)
+        .replace("$MIN_RECOMMENDED$", minGB.toString());
+    if (lod != null) {
+        msg = msg + "\n\n<strong>" + lod + "</strong> (LOD rendering) needs extra memory. "
+            + "If you can't allocate more, disable all LOD mods using unsup flavour picker.";
+    }
+    Startup.addBootWarning(msg)
+        .withDontShowAgain(lod != null ? "low_memory_lod_check" : "low_memory_check")
+        .withMemoryAllocationGuide();
+}
+
+// too much memory
+if (xmxGB > maxGB) {
+    Startup.addBootWarning(LanguageProvider.get("custom.excessive_allocation")
+            .replace("$XMX$", xmx)
+            .replace("$MIN_RECOMMENDED$", minGB.toString())
+            .replace("$MAX_RECOMMENDED$", maxGB.toString()))
+        .withDontShowAgain("excessive_memory_check")
+        .withMemoryAllocationGuide();
+}
+
+if (PlatformHelp.isWindows() && swapBytes == 0) {
+    Startup.addBootWarning(LanguageProvider.get("custom.windows_no_swap").replace("$XMX$", xmx))
+        .withDontShowAgain("windows_no_swap_check")
+        .withMemoryAllocationGuide();
+}

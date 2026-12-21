@@ -1,0 +1,51 @@
+var RECOMMEND_ZGC_FROM_GB = 8.0;
+var ZGC_MIN_GB = 6.0;
+
+var xmxBytes = MemoryUtils.getJvmMaxHeapBytes();
+var xmxGB = MemoryUtils.bytesToGigabytes(xmxBytes);
+var xmx = MemoryUtils.formatMemorySize(xmxBytes);
+
+var jvmArgs = ArgUtils.getSafeJvmArgs();
+var args = jvmArgs == null ? "" : jvmArgs;
+
+var gc = "G1 (default)";
+if (args.contains("-XX:+UseZGC")) {
+    gc = "ZGC";
+} else if (args.contains("-XX:+UseShenandoahGC")) {
+    gc = "Shenandoah";
+} else if (args.contains("-XX:+UseParallelGC")) {
+    gc = "Parallel";
+} else if (args.contains("-XX:+UseSerialGC")) {
+    gc = "Serial";
+} else if (args.contains("-XX:+UseG1GC")) {
+    gc = "G1";
+}
+var lowPause = gc == "ZGC" || gc == "Shenandoah";
+
+Startup.putCopiedResult("gc_info", "GC: " + gc + ", Xmx " + xmx, 1);
+
+if (xmxGB >= RECOMMEND_ZGC_FROM_GB && !lowPause) {
+    var msg = LanguageProvider.get("custom.large_heap_zgc").replace("$XMX$", xmx);
+    if (gc != "G1 (default)") {
+        msg = msg + "\n\nYour arguments explicitly select <strong>" + gc
+            + "</strong>. Remove that flag (and any G1 tuning flags, e.g. Aikar's) when adding ZGC, "
+            + "otherwise Java will refuse to start.";
+    }
+    Startup.addBootWarning(msg)
+        .withDontShowAgain("zgc_recommendation_check")
+        .withJvmArgsGuide();
+}
+
+// zgc with too low memory
+if (gc == "ZGC" && xmxGB < ZGC_MIN_GB) {
+    Startup.addBootWarning("You are using <strong>ZGC</strong> with only <strong>" + xmx + "</strong> of memory.\n\n"
+            + "ZGC needs spare heap to work well. With this little memory it can cause freezes. "
+            + "Allocate at least <strong>" + ZGC_MIN_GB + " GB</strong> or remove <strong>-XX:+UseZGC</strong>.")
+        .withDontShowAgain("zgc_small_heap_check")
+        .withMemoryAllocationGuide()
+        .withJvmArgsGuide();
+}
+
+if (args.contains("ZGenerational")) {
+    Startup.putCopiedResult("zgc_generational_flag", "Obsolete -XX:+/-ZGenerational flag present (ignored on Java 24+)", 1);
+}

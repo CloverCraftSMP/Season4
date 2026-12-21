@@ -27,3 +27,6 @@ shown_greeting = true
 
 [gui_customisation]
 theme_file_name = "FlatDarculaLaf"
+
+[scripts]
+generate_scripts_folder_with_example = false
