@@ -5,6 +5,9 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 ## [Unreleased]
 
+### Changed
+- Replaced parrot with chicken in "The Twelve Days of Christmas" advancement, as parrots refused to breed in captivity.
+
 ## [4.4.1] - 2026-12-20
 
 ### Fixed

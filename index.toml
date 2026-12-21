@@ -619,7 +619,7 @@ metafile = true
 
 [[files]]
 file = "mods/clover-core.pw.toml"
-hash = "933af4f58ad0f4b4e459a6767ea827dfcf2e6eac5001e88be4adbe6de58b1b3c"
+hash = "73650f8439d8c6669f78602c036f0d13e49208be98f8327d9a304e09aaae2ebe"
 metafile = true
 
 [[files]]
