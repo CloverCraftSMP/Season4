@@ -1,13 +1,13 @@
 name = "MezzConfig (client)"
-filename = "mezz_config-26.1.2-fabric-0.7.3.jar"
+filename = "mezz_config-26.1.2-fabric-0.7.6.jar"
 side = "client"
 
 [download]
-url = "https://cdn.modrinth.com/data/7tEfOcA7/versions/TCTvfyxv/mezz_config-26.1.2-fabric-0.7.3.jar"
+url = "https://cdn.modrinth.com/data/7tEfOcA7/versions/TfW9T1B2/mezz_config-26.1.2-fabric-0.7.6.jar"
 hash-format = "sha512"
-hash = "64e008f0268000f44699f903fdf86916201936d74d7152fb2fbc7e8f0bd24a1e9a80bb748a3d9fcd9609990ef6c9dde6384af82f9790d51927793670b978ebd9"
+hash = "2cd92f4b7aa5e96fa917fba4dd49b065f1ed31b2173d2a689531731a89a3c7d9c63e5002d818626b3247c332f4bd9c866d0fc22590e2cfd7c0dd9ad6eff4a548"
 
 [update]
 [update.modrinth]
 mod-id = "7tEfOcA7"
-version = "TCTvfyxv"
+version = "TfW9T1B2"
