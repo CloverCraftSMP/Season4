@@ -5,6 +5,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 ## [Unreleased]
 
+## [4.4.3] - 2026-12-27
+
 ### Added
 - End city chests now have a 15% chance to drop Mending books
 - Seasonal challenge advancements now give an I.O.U. upon completion
