@@ -1,0 +1,7 @@
+{
+  "Breaking": {
+    "break_mode": "NEVER",
+    "enable_fake_player_break": false,
+    "blast_resistance": "IMMUNE"
+  }
+}

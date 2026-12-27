@@ -1,13 +1,13 @@
 name = "Clover"
-filename = "clover-4.1.5+26.1.2.jar"
+filename = "clover-4.1.6+26.1.2.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/SnT761HH/versions/q3iG8sSh/clover-4.1.5%2B26.1.2.jar"
+url = "https://cdn.modrinth.com/data/SnT761HH/versions/FYJPRLj6/clover-4.1.6%2B26.1.2.jar"
 hash-format = "sha512"
-hash = "0ee4ac4837f1a178c52f1e4d0204ec98a6603359dfaef8f5e707a9e5dbf99a5c737607492147d9c5752e6c75ff8dc194543393908cab7df7d7302423a26371c5"
+hash = "01183aff89bc99e570588bcf3739bc16528fa380b28b0a8925ec219ef419244d3003c55859c298d67308002fa459e041ad8dda4ca6f5e631b5e82f52fbef93ef"
 
 [update]
 [update.modrinth]
 mod-id = "SnT761HH"
-version = "q3iG8sSh"
+version = "FYJPRLj6"

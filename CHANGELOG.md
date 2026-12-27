@@ -5,6 +5,14 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 ## [Unreleased]
 
+### Added
+- End city chests now have a 15% chance to drop Mending books
+- Seasonal challenge advancements now give an I.O.U. upon completion
+- "Happy Holidays!" advancement for completing every other winter advancement
+
+### Changed
+- Lootr containers are now unbreakable
+
 ## [4.4.2] - 2026-12-21
 
 ### Changed

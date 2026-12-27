@@ -342,6 +342,10 @@ file = "config/fsit.yml"
 hash = "909d557388e46be651c1c5b976e47f26b332fecb4807ce798f65ce0004f4ce4b"
 
 [[files]]
+file = "config/lootr-common.jsonc"
+hash = "534cfc71fd53103f1a2ce47573a21c9cb83dfb80585aa3ace6599708786aa0e2"
+
+[[files]]
 file = "config/luckperms/luckperms.conf"
 hash = "ed8d0ab434fddead09884c3f37b9bdbe4e02f12a998f79f0f50d86921fc45f40"
 
@@ -619,7 +623,7 @@ metafile = true
 
 [[files]]
 file = "mods/clover-core.pw.toml"
-hash = "73650f8439d8c6669f78602c036f0d13e49208be98f8327d9a304e09aaae2ebe"
+hash = "fad43c9be4127842ecdc2eb8f3f5821551cd2ab321a12be0c322a10aae218a61"
 metafile = true
 
 [[files]]
