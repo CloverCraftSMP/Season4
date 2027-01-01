@@ -1,13 +1,13 @@
 name = "Simple Discord Link"
-filename = "SimpleDiscordLink-Universal-3.4.5.jar"
+filename = "SimpleDiscordLink-Universal-3.4.6.jar"
 side = "server"
 
 [download]
-url = "https://cdn.modrinth.com/data/Sh0YauEf/versions/gRJBLNWh/SimpleDiscordLink-Universal-3.4.5.jar"
+url = "https://cdn.modrinth.com/data/Sh0YauEf/versions/JEv87LBL/SimpleDiscordLink-Universal-3.4.6.jar"
 hash-format = "sha512"
-hash = "626e3c424abbaf9dfb69f73906dbad01d2d1d0d2fdb83b6767395860297c6f55a4b7a91e17fbd76666c032ad8519ff54bf8c4529e7912ba706c986197b88a770"
+hash = "e043d6e2148adc379a5fc36968ae7a6a3f03bb42b3f577b16cbfcbd694c3f134d20b3051555fccc0b4a789f619c5ace17ab6aa5edce9414ce8eaf3bc81411682"
 
 [update]
 [update.modrinth]
 mod-id = "Sh0YauEf"
-version = "gRJBLNWh"
+version = "JEv87LBL"

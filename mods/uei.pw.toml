@@ -1,13 +1,13 @@
 name = "Universal Enchantment Info (JEI/REI/EMI/RRV)"
-filename = "uei-1.6.0-fabric+26.1.2.jar"
+filename = "uei-1.7.0-fabric+26.1.2.jar"
 side = "client"
 
 [download]
-url = "https://cdn.modrinth.com/data/c39iXKSf/versions/CzzcLpyb/uei-1.6.0-fabric%2B26.1.2.jar"
+url = "https://cdn.modrinth.com/data/c39iXKSf/versions/uPMKnmvM/uei-1.7.0-fabric%2B26.1.2.jar"
 hash-format = "sha512"
-hash = "479868c58fa3cd865032278ee7ed8791f387af7814236ccf017a2bb8d9930d5022a6e9c0d01e71ba63ee32caa5020558deb3b5e8b6900f81bf4457af978a35e3"
+hash = "62e9ff997d7b9b98f5ace626f4d26d8f3e3c9952b7fa86739836db298c124e2f45c3c6f12fe4adfeebd7ee03b85f9fccd5d0da9890af1759acda3af97427641a"
 
 [update]
 [update.modrinth]
 mod-id = "c39iXKSf"
-version = "CzzcLpyb"
+version = "uPMKnmvM"
