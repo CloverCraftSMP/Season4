@@ -1,13 +1,13 @@
 name = "Recolourful Containers GUI + HUD (DARK)"
-filename = "Recolourful Containers DARK 3.1.4 (1.19.4+).zip"
+filename = "Recolourful Containers DARK 3.1.5 (1.19.4+).zip"
 side = "client"
 
 [download]
-url = "https://cdn.modrinth.com/data/sQCUH0Mr/versions/YT13xMrw/Recolourful%20Containers%20DARK%203.1.4%20%281.19.4%2B%29.zip"
+url = "https://cdn.modrinth.com/data/sQCUH0Mr/versions/usNMmbml/Recolourful%20Containers%20DARK%203.1.5%20%281.19.4%2B%29.zip"
 hash-format = "sha512"
-hash = "3b2e067a51177e2fc20f9d1ae999d580a604650287a29f9786ab6e8adfc2b99432ae8fb1be92e21bbe4134560332e70ce7b86191eb8d3a647b367505d1708a0d"
+hash = "8f37f06dc3373330efb2abbe9a0e1a2c18bf388d4fe1221dde1cec484c1ff03392a426f811d23071d0b701f24b2568135ec3d4aaf19dc017fe0fa03b2037e306"
 
 [update]
 [update.modrinth]
 mod-id = "sQCUH0Mr"
-version = "YT13xMrw"
+version = "usNMmbml"

@@ -1,13 +1,13 @@
 name = "Villager Names"
-filename = "villagernames-26.1.2-9.0.jar"
+filename = "villagernames-26.1.2-9.1.jar"
 side = "server"
 
 [download]
-url = "https://cdn.modrinth.com/data/gqRXDo8B/versions/sDTLLi7I/villagernames-26.1.2-9.0.jar"
+url = "https://cdn.modrinth.com/data/gqRXDo8B/versions/BIPfgw11/villagernames-26.1.2-9.1.jar"
 hash-format = "sha512"
-hash = "773de19d7d0472ac1203a6018b328a265e0334833928d189b28afa10ac1e5ed1784265b09984b48bd3bc5a14cf95a0c765b02bcdf2c27afecfb8bdc0c9e6436c"
+hash = "8914eaeba6671a6600d6a2b30cf8a71c4c9742cee57dffa277d6d51ca8fb910f2062c3c19c6873724fd1ef94424a4da296da1a3194dd70679858b3c24dcc87de"
 
 [update]
 [update.modrinth]
 mod-id = "gqRXDo8B"
-version = "sDTLLi7I"
+version = "BIPfgw11"

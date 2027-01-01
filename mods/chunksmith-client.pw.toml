@@ -1,13 +1,13 @@
 name = "Chunksmith (client LOD)"
-filename = "chunksmith-5.1.1+26.1.jar"
+filename = "chunksmith-5.2.2+26.1.jar"
 side = "client"
 
 [download]
-url = "https://cdn.modrinth.com/data/4BeAEBIb/versions/9y4JCG1t/chunksmith-5.1.1%2B26.1.jar"
+url = "https://cdn.modrinth.com/data/4BeAEBIb/versions/thgSp1pF/chunksmith-5.2.2%2B26.1.jar"
 hash-format = "sha512"
-hash = "3d8bc690e08dd1866289b897869c4a8fa89983f49c340801d7e49ddb67424d02f89429b5d8d406ed6926db70fea12ce65610745e15a77d8e2a86f4e21bdf61b7"
+hash = "5ed77ae4b64656cff830f00f8d0a70f1327c7e54b95f4f0b1e9f817648085d0b4f14c66e309dd90b40be847d8bd3bb0b5633c8b38351b875a2a8dabf93ba4c0d"
 
 [update]
 [update.modrinth]
 mod-id = "4BeAEBIb"
-version = "9y4JCG1t"
+version = "thgSp1pF"
